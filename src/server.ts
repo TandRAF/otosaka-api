@@ -3,7 +3,7 @@ import { config } from "./shared/config.js";
 import { sqlite } from "./shared/db/client.js";
 
 const server = app.listen(config.PORT, () => {
-  console.log(`API running on http://localhost:${config.PORT} (${config.NODE_ENV})`);
+  console.log(`API running on http://localhost:${config.PORT}/api (${config.NODE_ENV})`);
 });
 
 
